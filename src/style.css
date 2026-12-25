@@ -1,0 +1,122 @@
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --muted: #666666;
+  --border: #eaeaea;
+  --bing-green: #006747;
+  --krillion-red: #b9160b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Top Navigation */
+header {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+  margin-bottom: 4rem;
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.15s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--text);
+}
+
+/* Paragraph Links */
+p a[href^="https://www.binghamton.edu/"],
+p a[href="https://www.krillion.io/"] {
+  text-decoration: none;
+  transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+
+p a[href^="https://www.binghamton.edu/"] {
+  color: var(--bing-green);
+}
+
+p a[href="https://www.binghamton.edu/"] {
+  font-weight: bold;
+}
+
+p a[href="https://www.krillion.io/"] {
+  color: var(--krillion-red);
+}
+
+p a[href^="https://www.binghamton.edu/"]:hover,
+p a[href^="https://www.binghamton.edu/"]:focus,
+p a[href="https://www.krillion.io/"]:hover,
+p a[href="https://www.krillion.io/"]:focus {
+  opacity: 0.6;
+}
+
+/* Main Content */
+h1 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.75rem;
+}
+
+.bio {
+  font-size: 0.95rem;
+  color: #333333;
+  max-width: 52ch;
+  margin-bottom: 2.5rem;
+}
+
+/* Quick Links Row */
+.links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.links a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.9rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 2px;
+  transition: border-color 0.15s ease;
+}
+
+.links a:hover {
+  border-bottom-color: var(--text);
+}
+
+/* Watermark */
+.watermark {
+  position: fixed;
+  bottom: 20px;
+  right: 24px;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  opacity: 0.35;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1000;
+}
