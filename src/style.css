@@ -1,10 +1,11 @@
 :root {
-  --bg: #ffffff;
-  --text: #111111;
-  --muted: #666666;
-  --border: #eaeaea;
-  --bing-green: #006747;
-  --krillion-red: #b9160b;
+  --bg: #0d0d0d;            
+  --text: #ededed;          
+  --text-secondary: #a1a1a1;
+  --muted: #737373;         
+  --border: #262626;        
+  --bing-green: #10b981;     
+  --krillion-red: #f87171;   
 }
 
 * {
@@ -30,19 +31,16 @@ header {
   padding-bottom: 1rem;
   margin-bottom: 4rem;
 }
-
 nav {
   display: flex;
   gap: 1.5rem;
 }
-
 nav a {
   color: var(--muted);
   text-decoration: none;
   font-size: 0.9rem;
   transition: color 0.15s ease;
 }
-
 nav a:hover,
 nav a.active {
   color: var(--text);
@@ -59,10 +57,6 @@ p a[href^="https://www.binghamton.edu/"] {
   color: var(--bing-green);
 }
 
-p a[href="https://www.binghamton.edu/"] {
-  font-weight: bold;
-}
-
 p a[href="https://www.krillion.io/"] {
   color: var(--krillion-red);
 }
@@ -71,7 +65,7 @@ p a[href^="https://www.binghamton.edu/"]:hover,
 p a[href^="https://www.binghamton.edu/"]:focus,
 p a[href="https://www.krillion.io/"]:hover,
 p a[href="https://www.krillion.io/"]:focus {
-  opacity: 0.6;
+  opacity: 0.75;
 }
 
 /* Main Content */
@@ -84,7 +78,7 @@ h1 {
 
 .bio {
   font-size: 0.95rem;
-  color: #333333;
+  color: var(--text-secondary);
   max-width: 52ch;
   margin-bottom: 2.5rem;
 }
@@ -108,6 +102,48 @@ h1 {
   border-bottom-color: var(--text);
 }
 
+/* Certification Cards */
+.certification-card { 
+  display: flex; 
+  align-items: flex-start; 
+  gap: 20px;
+  margin-bottom: 24px; 
+}
+
+.certification-image { 
+  width: 300px; 
+  height: auto; 
+  flex-shrink: 0; 
+  object-fit: contain; 
+  border-radius: 6px;
+}
+
+.certification-details { 
+  flex: 1; 
+  line-height: 1.4;
+}
+
+.certification-details h2 { 
+  color: var(--text);
+  font-size: 20px; 
+  font-weight: 600; 
+  margin-bottom: 4px; 
+}
+
+.certification-details ul { 
+  margin: 0 0 6px 20px; 
+  color: var(--text-secondary);
+}
+
+.certification-details li { 
+  margin-bottom: 1px; 
+}
+
+.certification-details p { 
+  margin-bottom: 0; 
+  color: var(--text-secondary);
+}
+
 /* Watermark */
 .watermark {
   position: fixed;
@@ -115,6 +151,7 @@ h1 {
   right: 24px;
   font-size: 0.85rem;
   letter-spacing: 0.05em;
+  color: var(--muted);
   opacity: 0.35;
   pointer-events: none;
   user-select: none;
